@@ -358,7 +358,7 @@ public class JavaBasics{
     }
 }
 
-------------OR------------
+--------------------------------------------------OR---------------------------------------------------
 
 import java.util.*;
 public class JavaBasics{
@@ -794,7 +794,10 @@ public class JavaBasics{
         System.out.println(" max profit is:"+buyAndSellStocks(prices));
     }
 }
-                                                      " ARRAY'S ASSIGNMENT "
+
+------------------------------------------ARRAY'S ASSIGNMENT---------------------------------------------       
+
+
 //Question 1:Given an integer array nums, return true if any value appears at least twice in the array, and return false if every element is distinct.
 Example 1:Input:nums = [1, 2, 3, 1]
 Output: true 
@@ -909,7 +912,7 @@ public class JavaBasics{
     }
 }
 
----------------------- MY SOLUTION (BRUTE FORCE) MAY BE WRONG IT IS IN LEARNING PHASE ----------------------
+-------------- MY SOLUTION (BRUTE FORCE) MAY BE WRONG IT IS IN LEARNING PHASE ------------------
 
 import java.util.*;
 public class JavaBasics{
@@ -1037,10 +1040,11 @@ Constraints:
 • 0 <= nums . length <= 3000 
 •-105 <= nums [ i ] <= 105
 
------------BRUTE FORCE----------
+
 import java.util.*;
 public class JavaBasics{
 
+    //-----------BRUTE FORCE----------
     public static void returnTriplets(int nums[]){
         //String rtrn='0';
          System.out.print("[");
@@ -1159,22 +1163,17 @@ import java.util.*;
 public class JavaBasics {
     public static void Sort(int arr[]) {
     
-        // Step 1: पहले एलिमेंट को सॉर्टेड मानकर 1st इंडेक्स से शुरू करें
         for (int i = 1; i < arr.length; i++) {
-            int curr = arr[i]; // वर्तमान वैल्यू को सुरक्षित रखें
+            int curr = arr[i]; 
             int prev = i - 1;
 
-            // Step 2: सही जगह ढूँढने के लिए पीछे के एलिमेंट्स से तुलना करें
             while (prev >= 0 && arr[prev] > curr) {
-                arr[prev + 1] = arr[prev]; // बड़ी वैल्यू को आगे खिसकाएं
+                arr[prev + 1] = arr[prev]; 
                 prev--;
             }
-
-            // Step 3: सही खाली जगह पर 'curr' को रख दें
+            
             arr[prev + 1] = curr;
         }
-
-        // आउटपुट प्रिंट करें
         for (int i = 0; i < arr.length; i++) {
             System.out.print(arr[i] + " ");
         }
@@ -1423,7 +1422,9 @@ public class JavaBasics{
     }
 }
 
-// Q.38 -> SPIRAL MATRIX PROBLEM.                                      [ ASKED IN GOOGLE, AMAZON, ORACLE, MICROSOFT, APPLE, ADOBE etc. ]        -->     IMPORATANT QUESTION
+// Q.38 -> SPIRAL MATRIX PROBLEM.                                      
+
+# [ ASKED IN GOOGLE, AMAZON, ORACLE, MICROSOFT, APPLE, ADOBE etc. ]        -->     IMPORATANT QUESTION
 
 import java.util.*;
 public class JavaBasics{
@@ -1471,13 +1472,15 @@ public class JavaBasics{
     }
 }
 
-// Q.39 -> DIAGONAL SUM OF MATRIX.                                           [ ASKED IN GOOGLE, AMAZON, ORACLE, MICROSOFT, APPLE, ADOBE etc. ] 
+// Q.39 -> DIAGONAL SUM OF MATRIX.                                           
+
+# [ ASKED IN GOOGLE, AMAZON, ORACLE, MICROSOFT, APPLE, ADOBE etc. ] 
 
 
-------------------BRUTE FORCE SOLUTION { T.C = O(n^2) }-------------------
 import java.util.*;
 public class JavaBasics{
 
+    // BRUTE FORCE SOLUTION { T.C = O(n^2) }
     public static void diagonalSum(int matrix[][]){
         int PDsum=0;
         int SDsum=0;
@@ -1528,7 +1531,9 @@ public class JavaBasics{
     }
 }
 
-// Q.40 -> SEARCH ( FINDING ELEMENT ) IN SORTED MATRIX/2D ARRAY.                [ ASKED IN ORACLE ]  
+// Q.40 -> SEARCH ( FINDING ELEMENT ) IN SORTED MATRIX/2D ARRAY.                
+
+# [ ASKED IN ORACLE ]  
 
 import java.util.*;
 public class JavaBasics{
@@ -1559,6 +1564,7 @@ public class JavaBasics{
 }
 
 ------------------SAME BUT DIFFERENT APPROCH-------------------
+
 import java.util.*;
 public class JavaBasics{
 
@@ -1587,7 +1593,7 @@ public class JavaBasics{
     }
 }
 
----------------------------------ASSIGNMENT (PRACTICE QUESTIONS) ON 2D ARRAY/MATRIX----------------------------
+---------------------ASSIGNMENT (PRACTICE QUESTIONS) ON 2D ARRAY/MATRIX------------------------
 
 Question 1 :Print the number of 7’s that are in the 2d array.
 Example :
@@ -1677,14 +1683,14 @@ public class JavaBasics{
     }
 }
 
-----------------------------------------STRINGS------------------------------------------------
+# ----------------------STRINGS----------------------------
 
 // Q.41 -> CHECK IF STRING IS PALINDROME.
 
-----------------BRUTE FORCE-----------------
 import java.util.*;
 public class JavaBasics{
 
+    //--------------BRUTE FORCE------------
     public static void Palindrome(String str){
         String str1="";
         for(int i=str.length()-1; i>=0; i--){
@@ -1704,6 +1710,7 @@ public class JavaBasics{
 }
 
 -------------------OPTIMISED-------------------
+
 import java.util.*;
 public class JavaBasics{
 
@@ -1756,6 +1763,7 @@ public class JavaBasics{
 // Q.43 -> SUBSTRING OF GIVEN STRING.
 
 -----INBUILT SUBSTRING FUNCTION { str.substring(si,ei) }---------
+
 import java.util.*;
 public class JavaBasics{
 
@@ -1793,7 +1801,10 @@ public class JavaBasics{
     }
 }
 
-// Q.45 -> CONVERT EACH FIRST LETTER OF EACH WORD TO UPPER CASE.           { ASKED IN <CODE_NATION> }
+// Q.45 -> CONVERT EACH FIRST LETTER OF EACH WORD TO UPPER CASE.           
+
+# { ASKED IN <CODE_NATION> }
+
 import java.util.*;
 public class JavaBasics{
 
@@ -1818,7 +1829,10 @@ public class JavaBasics{
     }
 }
 
-// Q.46 -> STRING COMPRESSION.                                  { ASKED IN AMAZON --- MOST COMMON QUESTION }
+// Q.46 -> STRING COMPRESSION.                                  
+
+# { ASKED IN AMAZON --- MOST COMMON QUESTION }
+
 import java.util.*;
 public class JavaBasics{
 
@@ -1861,6 +1875,7 @@ public class JavaBasics{
 }
 
 // Q.47 -> COUNT LOWERCASE VOWEL.
+
 import java.util.*;
 public class JavaBasics{
 
@@ -1882,7 +1897,7 @@ public class JavaBasics{
     }
 }
 
-----------------STRING QUESTIONS (ASSIGNMENT)-------------------
+-------------------------------STRING QUESTIONS (ASSIGNMENT)------------------------------------
 
 // Q.48 -> CHECK ANAGRAMS.
 What are anagrams?
@@ -1918,7 +1933,7 @@ public class JavaBasics{
     }
 }
 
-----------------------------------------BIT_MANIPULATION------------------------------------------------
+# -----------------BIT_MANIPULATION--------------------
 
 // Q.49 -> CHECK FOR ODD OR EVEN.
 
@@ -2136,7 +2151,9 @@ public class JavaBasics{
     }
 }
 
-// Q.59 --> MODULAR EXPONENTIATION.             { ASKED IN GOOGLE }  
+// Q.59 --> MODULAR EXPONENTIATION.             
+
+# { ASKED IN GOOGLE }  
 
 import java.util.*;
 public class JavaBasics{
@@ -2163,7 +2180,7 @@ public class JavaBasics{
 
 }
 
----------------------------------------BIT MANIPULATION QUESTIONS (ASSIGNMENT)--------------------------------------
+--------------------------BIT MANIPULATION QUESTIONS (ASSIGNMENT)------------------------------
 
 // Q.60 --> WHAT IS THE VALUE OF X^X FOR ANY VALUEOF X?
 
@@ -2244,7 +2261,7 @@ public class JavaBasics{
 https://graphics.stanford.edu/~seander/bithacks.html
 
 
--------------------------------------------OOPS------------------------------------------------
+# -------------------------OOPS---------------------------
 
 // Q. --> METHOD OVERLOADING.
 
@@ -2281,12 +2298,14 @@ public class OOPS{
         d.eat();
     }
 }
+
 class Animal{
 
     void eat(){
         System.out.println("eat everything");
     }
 }
+
 class Deer extends Animal{
 
     void eat(){
@@ -2294,11 +2313,12 @@ class Deer extends Animal{
     }
 }
 
------------------------ASSIGNMENT QUESTIONS {OOPS}--------------------------
+---------------------------------ASSIGNMENT QUESTIONS {OOPS}-----------------------------------
 
 // Q.65 --> PRINT THE SUMM, DIFFERENCE AND PRODUCT OF TWO COMPLEX NUMBER BY CREATING A CLASS NAMED 'COMPLEX' WITH SEPERATE METHODS FOR EACH OPERATION WHOSE REAL AND IAMGINARY PART ARE ENETERED BY USER.
 
 ---------------------BRUTE FORCE---------------------
+
 import java.util.*;
 public class OOPS{
 
@@ -2318,6 +2338,7 @@ public class OOPS{
         cmplx.product(c,d,e,f);
     }
 }
+
 class Complex{
 
     public void sum(double c, double d,double e, double f){
@@ -2355,7 +2376,9 @@ public class OOPS{
         g.printComplex();
     }
 }
+
 class Complex{
+
     int real;
     int imag;
     
@@ -2386,18 +2409,21 @@ class Complex{
 }
 
 // Q.66 --> WHAT IS THE OUTPUT OF THE FOLLOWING PROGRAM?
+
 class Automobile{
 
     private String drive(){
         return "Driving vehicle";
     }
 }
+
 class Car extends Automobile{
 
     protected String drive(){
         return "Driving vehicle";
     }
 }
+
 public class ElectricCar extends Car{
 
     public final String drive() {
@@ -2411,13 +2437,18 @@ public class ElectricCar extends Car{
 }
 
 A. Driving vehicle
+
 B. Driving electric car
+
 C. Driving car
+
 D. The code does not compile
 
 //HAVE COMPILATION ERROR ->  FILE NAME = PUBLIC CLASS NAME ,ELSE PRINT -> (B) DRIVING ELECTRIC CAR
 
+
 // Q.67 -->  LOOK AT THE FOLLOWING CODE AND CHOOSETHE RIGHT OPTION FOR THE WORD:
+
 //Shape.java
 public class Shape{
 
@@ -2425,6 +2456,7 @@ public class Shape{
         System.out.println("Display-base");
     }
 }
+
 //Circle.java
 public class Circle extends Shape{
 
@@ -2432,11 +2464,17 @@ public class Circle extends Shape{
         System.out.println("Display-base");
     }
 }
+
 a. Only protected can be used.
+
 B. public and protected both can be used.
+
 C. public, protected, and private can be used.
+
 d. Only public can be used.
+
 // ANS-B (JAVA DOES NOT ALLOW TO REDUCE THE VISIBILITY OF THE INHERITED METHOD,  default AND private WILL REDUCE THE VISIBILITY OF THE INHERITED METHOD).
+
 
 // Q.68 --> WHAT IS THE OUTPUT OF THE FOLLOWING PROGRAM?
 abstract class Car{
@@ -2454,6 +2492,7 @@ abstract class Car{
         System.out.println("3");
     }
 }
+
 public class BlueCar extends Car{
 
     //instance initialization block
@@ -2469,10 +2508,15 @@ public class BlueCar extends Car{
         new BlueCar();
     }
 }
+
 A. 23451
+
 B. 12354
+
 C. 13245
+
 D. The code does not compile.
+
 //ANS-C (Theclass is loaded first,with the static initialization block called and 1 is outputted
 first. When the BlueCar is created in the main() method, the super class initialization
 happens first. The instance initialization blocks are executed before the constructor,
@@ -2484,7 +2528,8 @@ blocks again being called before the constructor, outputting 45. The result is t
 // TASK --> READ UP ABOUT BASICS OF EXCEPTION HANDLING FROM HERE.
 https://www.w3schools.com/java/java_try_catch.asp
 
--------------------------------------------RECURSION BASICS (PART 1)-------------------------------------------
+
+# --------------RECURSION BASICS (PART 1)-------------
 
 // Q.69 --> PRINT NUMBER SFROM N TO 1 (DECREASING ORDER) USING RECURSION.
 
@@ -2665,6 +2710,7 @@ public class RecursionBasics{
 }
 
 // Q.79 --> Tiling Problem
+
 Given a "2 x n" floor and tiles of size "2 x 1", count the number of
 ways to tile the given floor using the 2 x 1 tiles.
 (A tile can either be placed horizontally or vertically. )
@@ -2710,6 +2756,7 @@ public class RecursionBasics{
 }
 
 // Q.81 --> Friends Pairing Problem
+
 Given n friends, each one can remain single or can be paired up with some other
 friend. Each friend can be paired only once. Find out the total number of ways in
 which friends can remain single or can be paired up.
@@ -2764,11 +2811,12 @@ public class RecursionBasics{
     }
 }
 
---------------------------------------ASSIGNMENT QUESTIONS (RECURSION BASICS)-------------------------------------
+--------------------------ASSIGNMENT QUESTIONS (RECURSION BASICS)-----------------------------
 
 Question 1 : For a given integer array of size N. You have to find all the occurrences
 (indices) of a given element (Key) and print them. Use a recursive function to solve this
 problem.
+
 Sample Input : arr[ ] = {3, 2, 4, 5, 6, 2, 7, 2, 2}, key = 2
 Sample Output : 1 5 7 8
 
@@ -2818,8 +2866,10 @@ public class RecursionBasics{
 Question 2 :
 You are given a number (eg -  2019), convert it into a String of english like
 “two zero one nine”.  Use a recursive function to solve this problem.
+
 NOTE- The digits of the number will only be in the range 0-9 and the last digit of a number
 can’t be 0.
+
 Sample Input : 1947
 Sample Output : “one nine four seven”
 
@@ -2904,13 +2954,17 @@ public class RecursionBasics{
 
 Question 4 : We aregivenastring S, weneedto find the count of all contiguous substrings
 starting and ending with the same character.
+
 Sample Input 1 : S = "abcab"
 Sample Output 1 : 7
+
 There are 15 substrings of "abcab" : a, ab, abc, abca, abcab, b, bc, bca, bcab, c, ca, cab, a, ab, b
 Out of the above substrings, there are 7 substrings : a, abca, b, bcab, c, a and b. So, only 7
 contiguous substrings start and end with the same character.
+
 Sample Input 2 : S = "aba"
 Sample Output 2 : 4
+
 The substrings are a, b, a and aba
 
 public class RecursionBasics{
@@ -2979,28 +3033,43 @@ Question 5 : TOWER OF HANOI(Important!)
 You have 3 towers and N disks of different sizes which can slide onto any tower. The puzzle
 starts with disks sorted in ascending order of size from top to bottom (i.e., each disk sits on
 top of an even larger one).
+
 You have the following constraints:
+
 (1) Only one disk can be moved at a time.
+
 (2) A disk is slid off the top of one tower onto another tower.
+
 (3) A disk cannot be placed on top of a smaller disk. Write a program to move the disks from
-the first tower to the
-last using Recursion/Stacks.
+the first tower to the last using Recursion/Stacks.
 
 Let rod 1 = 'A', rod 2 = 'B', rod 3 = 'C'.
 
 An example with 2 disks i.e. N=2:
+
 Step 1 : Shift the first disk from 'A' to 'B'.
+
 Step 2 : Shift the second disk from 'A' to 'C'.
+
 Step 3 : Shift the first disk from 'B' to 'C'.
 
+
 An example with 3 disks i.e. N=3 :
+
 Step 1 : Shift the first disk from 'A' to 'C'.
+
 Step 2 : Shift second disk from 'A' to 'B'.
+
 Step 3 : Shift the first disk from 'C' to 'B'.
+
 Step 4 : Shift the third disk from 'A' to 'C'.
+
 Step 5 : Shift the first disk from 'B' to 'A'.
+
 Step 6 : Shift second disk from 'B' to 'C'.
+
 Step 7 : Shift the first disk from 'A' to 'C'
+
 
 public class RecursionBasics {
 
@@ -3027,7 +3096,7 @@ public class RecursionBasics {
     }
 }
 
------------------------------DIVIDE & CONQUER---------------------------------
+# ------------------DIVIDE & CONQUER--------------------
 
 // Q. --> CODE OF MERGE SORT.
 
@@ -3126,7 +3195,10 @@ public class DividenConquer{
     }
 }
 
-// Q.84 --> Search in Rotated Sorted Array                                                    { IMPORTANT FOR INTERVIEVS }
+// Q.84 --> Search in Rotated Sorted Array                                                    
+
+# { IMPORTANT FOR INTERVIEVS }
+
 // input : sorted, rotated array with distinct numbers (in ascending order)
 // It is rotated at a pivot point. Find the index of given element.
 
@@ -3169,15 +3241,17 @@ public class DividenConquer{
     }
 }
 
---------------------------------------ASSIGNMENT QUESTIONS (DIVIDE & CONQUER)-------------------------------------
+---------------------------ASSIGNMENT QUESTIONS (DIVIDE & CONQUER)----------------------------
 
 // Q.85 -->
-// Question1:Apply Merge sort to sort an array of Strings.(Assume that all the characters in
-// all the Strings are in lowercase). (EASY)
-// Sample Input 1: arr = { "sun", "earth", "mars", "mercury"}
-// Sample Output 1: arr = { "earth", "mars", "mercury", "sun"}
 
-//-----------------------MY BRUTE FORCE SOLn WITH BUGS BUT WORK FOR THIS PARTICULAR QUESTION-----------------------
+Question1: Apply Merge sort to sort an array of Strings.(Assume that all the characters in all the Strings are in lowercase). (EASY)
+
+Sample Input 1: arr = { "sun", "earth", "mars", "mercury"}
+
+Sample Output 1: arr = { "earth", "mars", "mercury", "sun"}
+
+-----------MY BRUTE FORCE SOLn WITH BUGS BUT WORK FOR THIS PARTICULAR QUESTION------------------
 
 public class DividenConquer{
 
@@ -3245,7 +3319,7 @@ public class DividenConquer{
     }
 }
 
-//---------------------GEMINI CORRECTED MY SOLn USING .compareTo()-----------------------
+---------------------GEMINI CORRECTED MY SOLn USING .compareTo()-----------------------
 
 public class DividenConquer {
 
@@ -3310,6 +3384,7 @@ public class DividenConquer {
         printArr(str);
     }
 }
+
 -------------------------OR--------------------------------
 
 public class DividenConquer {
@@ -3375,19 +3450,25 @@ public class DividenConquer {
 }
 
 // Q.86 -->
-// Question 2 : Given an array nums of size n, return the majority element. (MEDIUM)
-// The majority element is the element that appears more than ⌊n/2⌋ times.You may assume
-// that the majority element always exists in the array.
-// Sample Input 1: nums = [3,2,3]
-// Sample Output 1: 3
-// Sample Input 2: nums = [2,2,1,1,1,2,2]
-// Sample Output 2: 2
-// Constraints(extra Conditions):
-// ● n == nums.length
-// ● 1 <= n <= 5 * 104
-// ●-109 <= nums[i] <= 109
+Question 2 : Given an array nums of size n, return the majority element. (MEDIUM)
 
-//---------------------MY BRUTE FORCE SOLn -> (n2)-----------------------
+The majority element is the element that appears more than ⌊n/2⌋ times. You may assume that the majority element always exists in the array.
+
+Sample Input 1: nums = [3,2,3]
+Sample Output 1: 3
+
+Sample Input 2: nums = [2,2,1,1,1,2,2]
+Sample Output 2: 2
+
+Constraints(extra Conditions):
+
+● n == nums.length
+
+● 1 <= n <= 5 * 104
+
+●-109 <= nums[i] <= 109
+
+---------------------MY BRUTE FORCE SOLn -> (n2)-----------------------
 
 public class DividenConquer{
 
@@ -3415,7 +3496,7 @@ public class DividenConquer{
     }
 }
 
-//-----------------------USING (DIVIDE & CONQUER) -> (nlogn)-------------------
+-----------------------USING (DIVIDE & CONQUER) -> (nlogn)-------------------
 
 public class DividenConquer {
 
@@ -3466,29 +3547,25 @@ public class DividenConquer {
 }
 
 // Q.87 -->
-// Question 3 : Given an array of integers. Find the Inversion Count in the array. (HARD)
+Question 3 : Given an array of integers. Find the Inversion Count in the array. (HARD)
 
-// Inversion Count:Foranarray, inversion count indicate show far(or close)the array is from
-// being  sorted. If thearray is already sorted then the inversion count is 0. If an array is
-// sorted in the reverse order then the inversion count is the maximum.
-// Formally, two elements a[i] and a[j] form an inversion if a[i] > a[j] and i < j.
+Inversion Count: For an array, inversion count indicate show far(or close)the array is from being  sorted. If the array is already sorted then the inversion count is 0. If an array is sorted in the reverse order then the inversion count is the maximum. Formally, two elements a[i] and a[j] form an inversion if a[i] > a[j] and i < j.
 
-// Sample Input 1: N = 5, arr[ ] = {2, 4, 1, 3, 5}
-// Sample Output 1: 3, because it has 3 inversions -(2, 1), (4, 1), (4, 3).
+Sample Input 1: N = 5, arr[ ] = {2, 4, 1, 3, 5}
+Sample Output 1: 3, because it has 3 inversions -(2, 1), (4, 1), (4, 3).
 
-// Sample Input 2 : N = 5, arr[ ] = {2, 3, 4, 5, 6}
-// Sample Output 2 : 0, because the array is already sorted
+Sample Input 2 : N = 5, arr[ ] = {2, 3, 4, 5, 6}
+Sample Output 2 : 0, because the array is already sorted
 
-// Sample Input 3 : N = 3, arr[] = {5, 5, 5}
-// Sample Output 3 : 0, because all the elements of the array are the same & already in a sorted
-// manner.
+Sample Input 3 : N = 3, arr[] = {5, 5, 5}
+Sample Output 3 : 0, because all the elements of the array are the same & already in a sorted manner.
 
-// (Hint : A sorting algorithm will be used to solve this question.)
-// Note- This question is important. Even if you are not able to come up with the approach,
-// please understand the solution.
+(Hint : A sorting algorithm will be used to solve this question.)
+
+Note- This question is important. Even if you are not able to come up with the approach, please understand the solution.
 
 
-//-----------MY BRUTE FORCE SOLn -> (n2)-----------
+-----------MY BRUTE FORCE SOLn -> (n2)-----------
 
 public class DividenConquer{
 
@@ -3509,7 +3586,9 @@ public class DividenConquer{
     }
 }
 
-//-----------GEMINI CORRECTED MY SOLn WITH count += (mid - i + 1), BUT IT IS NOT BEST SOLn BECAUSE HERE STATIC VARIABLE IS USED-------------
+--------GEMINI CORRECTED MY SOLn WITH count += (mid - i + 1), BUT IT IS NOT BEST SOLn------- 
+-------------------------BECAUSE HERE STATIC VARIABLE IS USED----------------------------------
+
 
 public class DividenConquer {
 
@@ -3625,7 +3704,7 @@ public class DividenConquer {
 
 
     
-------------------------------------------------BACKTRACKING----------------------------------------------------
+# --------------------BACKTRACKING------------------------
 
 // Q. --> BACKTRACKING ARRAYS -- ONLY FOR UNDERSTANDING.
 
@@ -4027,19 +4106,24 @@ public class Backtracking{
     }
 }
 
--------------------------------ASSIGNMENT QUESTION {BACKTRACKING}-----------------------------------
+-----------------------------ASSIGNMENT QUESTION {BACKTRACKING}-------------------------------
+
+
 // Q.95 -->
-Question 1 :
-Rat in a Maze
+Question 1 : Rat in a Maze
+
 You are given a starting position for a rat which is stuck in a maze at an initial point (0, 0) (the
 maze can be thought of as a 2-dimensional plane). The maze would be given in the form of a
 square matrix of order N * N where the cells with value 0 represent the maze’s blocked
 locations while value 1 is the open/available path that the rat can take to reach its destination.
 The rat's destination is at (N - 1, N - 1).
+
 Your task is to find all the possible paths that the rat can take to reach from source to
 destination in the maze.
+
 The possible directions that it can take to move in the maze are 'U'(up) i.e. (x, y- 1) , 'D'(down)
 i.e. (x, y + 1) , 'L' (left) i.e. (x - 1, y), 'R' (right) i.e. (x + 1, y).
+
 (This problem is similar to Grid ways.)
 <img width="767" height="436" alt="image" src="https://github.com/user-attachments/assets/dba8eb2d-5938-4855-a941-88491ec77bb7" />
 
@@ -4179,13 +4263,15 @@ public class Backtracking {
     }
 }
     
-<img width="566" height="667" alt="image" src="https://github.com/user-attachments/assets/73a40c1a-1fed-4dd8-8ce0-5ceba948ec3c" /> <img width="1321" height="670" alt="image" src="https://github.com/user-attachments/assets/d9c28c92-0dd5-4dd8-984e-e2c6393cabe2" />
+<img width="566" height="667" alt="image" src="https://github.com/user-attachments/assets/73a40c1a-1fed-4dd8-8ce0-5ceba948ec3c" /> 
+<img width="1321" height="670" alt="image" src="https://github.com/user-attachments/assets/d9c28c92-0dd5-4dd8-984e-e2c6393cabe2" />
 
 // Q.96 -->
-Question 2 :
-**Keypad Combinations**
+Question 2 : **Keypad Combinations**
+
 Given a string containing digits from 2-9 inclusive, print all possible letter combinations that
 the number could represent. You can print the answer in any order.
+
 A mapping of digits to letters (just like on the telephone buttons) is given below.Note that 1
 does not map to any letters.
 
@@ -4201,6 +4287,7 @@ Sample Input 3: digits = ""
 Sample Output 3: ””
 
 ------------------------------MY SOLn IMPROVED BY GEMENI-----------------------------
+
 public class Backtracking{
 
     static String str[]={"","","abc","def","ghi","jkl","mno","pqrs","tuv","wxyz"};
@@ -4243,6 +4330,7 @@ public class Backtracking{
         keypadStringCombinations("23","",0);
     }
 }
+
 -----------------OR-------------------
 
 public class Backtracking{
@@ -4320,26 +4408,36 @@ public class Backtracking {
 }
 
 // Q.97 -->
-Question 3 :
-Knight’s Tour
+
+Question 3 : Knight’s Tour
+
 Given a N*N board with the Knight placed on the first block of an empty board. Moving
 according to the rules of chess, knights must visit each square exactly once. Print the order of
 each cell in which they are visited.
 
 Sample Input 1 : N = 8
 Sample Output 1 :
+
 0  59  38  33  30  17   8  63
+
 37  34  31  60   9  62  29  16
+
 58   1  36  39  32  27  18   7
+
 35  48  41  26  61  10  15  28
+
 42  57   2  49  40  23   6  19
+
 47  50  45  54  25  20  11  14
+
 56  43  52   3  22  13  24   5
+
 51  46  55  44  53   4  21  12
 
 (Hint : Similar to N Queens
 
 //CONTINUING THE DSA AFTER 18 DAYS BCZ OF SOME REASONS AND SOMETIME NOT WILLING TO START, PLAYING GAMES BGMI, POKEMON AND WATCHED MOVIES.
+
 public class Backtracking {
 
     public static boolean isSafe(int board[][],int row, int col){
@@ -4388,7 +4486,7 @@ public class Backtracking {
     }
 }
 
-------------------------------------------------ARRAYLIST (VECTOR)----------------------------------------------------
+# --------------ARRAYLIST (VECTOR)-------------------
 
 // Q. --> OPERATION IN ARAYLIST.
 
@@ -4509,11 +4607,14 @@ public class ClassRoom {
     
 }
 
-// Q.98 --> FOR GIVEN N LINES ON X-AXIS, USE 2 LINES TO FORM A CONTAINER SUCH THAT IT HOLDS MAXIMUM WATER.            { AKSED IN -- FLIPKART, DUNZO }    
+// Q.98 --> FOR GIVEN N LINES ON X-AXIS, USE 2 LINES TO FORM A CONTAINER SUCH THAT IT HOLDS MAXIMUM WATER.            
+
+# { AKSED IN -- FLIPKART, DUNZO }  
+
  height = {1,8,6,2,5,4,8,3,7}
  <img width="842" height="502" alt="image" src="https://github.com/user-attachments/assets/2e7e6829-2356-4f05-9b84-248b9d6eda28" />
 
- import java.util.ArrayList;
+import java.util.ArrayList;
 public class ClassRoom{
 
     public static int maxWater(ArrayList<Integer> height){
@@ -4586,6 +4687,7 @@ public class ClassRoom{
 // Q.99 --> PAIR SUM 1
 
 FIND IF ANY PAIR IN A SORTED ARRAYLIST HAS A TARGET SUM.
+
 list={1,2,3,4,5}, target=5
 
 import java.util.ArrayList;
@@ -4644,6 +4746,7 @@ public class ClassRoom{
 // Q.100 --> PAIR SUM 2
 
 FIND IF ANY PAIR IN A SORTED & ROTATED ARRAYLIST HAS A TARGET SUM.
+
 list={11,15,6,8,9,10}, target=16
 
 import java.util.ArrayList;
@@ -4670,7 +4773,9 @@ public class ClassRoom{
     }
 }
 
-----------------------2 POINTER APPROACH WITH MODULO ARITHMETIC --> O(n)-------------------------                                { IMP, MUST REMEMBER THIS }
+----------------------2 POINTER APPROACH WITH MODULO ARITHMETIC --> O(n)-------------------------                                
+
+# { IMP, MUST REMEMBER THIS }
 
 import java.util.ArrayList;
 public class ClassRoom{
@@ -4710,11 +4815,11 @@ public class ClassRoom{
     }
 }
 
--------------------------------ASSIGNMENT QUESTION {ARRAYLIST}-----------------------------------
+-------------------------------ASSIGNMENT QUESTION {ARRAYLIST}---------------------------------
 
 // Q.101 -->
-Question 1 :
-Monotonic ArrayList (EASY)
+Question 1 : Monotonic ArrayList (EASY)
+
 An Arraylist is monotonic if it is either monotone increasing or monotone decreasing.
 An Arraylist nums is monotone increasing if for all i <= j, nums.get(i) <= nums.get(j). An
 Arraylist nums is monotone decreasing if for all i <= j, nums.get(i) >= nums.get(j).
@@ -4759,8 +4864,8 @@ public class ClassRoom{
 }
 
 // Q.102 -->
-Question 2 :
-Lonely Numbers in ArrayList (MEDIUM)
+Question 2 : Lonely Numbers in ArrayList (MEDIUM)
+
 You are given an integer arraylist nums. A number x is lonely when it appears only once, and
 no adjacent numbers (i.e. x + 1 and x - 1) appear in the arraylist.
 Return all lonely numbers in nums. You may return the answer in any order.
@@ -4832,16 +4937,20 @@ public class ClassRoom{
 }
 
 // Q.103 -->
-Question 3 :
-Most Frequent Number following Key (EASY)
+Question 3 : Most Frequent Number following Key (EASY)
+
 You are given an integer Arraylist nums. You are also given an integer key, which is present in
 nums.
 
 For every unique integer target in nums, count the number of times target immediately follows
 an occurrence of key in nums. In other words, count the number of indices i such that:
+
 0 <= i <= nums.size() - 2,
+
 nums.get(i) == key and,
+
 nums.get(i+1) == target.
+
 Return the target with the maximum count.
 (Assumption- that the target with maximum count is unique.)
 
@@ -4906,8 +5015,8 @@ public class ClassRoom{
 }
 
 // Q.104 -->
-Question 4 :
-Beautiful ArrayList (MEDIUM)
+Question 4 : Beautiful ArrayList (MEDIUM)
+
 An Arraylist nums of size n is beautiful if:
 
 Sample Input 1 : n = 4
@@ -4925,7 +5034,8 @@ Sample Output 2 :  [3,1,2,5,4]
 Constraints :
 ● 1 <= n <= 1000
 
-//I WAS UNABLE TO SOLVE AND UNDERSTAND THE SOLUTION AT THIS TIME DON'T KNOW WHY...., AFTER GIVING TWO DAYS AND SEEING THE SOLUTIN.
+//I WAS UNABLE TO SOLVE AND UNDERSTAND THE SOLUTION AT THIS TIME DON'T KNOW WHY...., AFTER GIVING TWO DAYS AND SEEING THE SOLUTION.
+
 import java.util.ArrayList;
 public class ClassRoom{ 
 
@@ -4982,9 +5092,10 @@ public class ClassRoom{
     }
 }
 
---------------------------------------LINKED LIST ( PART 1 )----------------------------------------------
+# ------------LINKED LIST ( PART 1 )-------------
 
 //Q. --> CREATION & OPERATION IN LINKED LIST.
+
 public class LinkedList {
 
     public static class Node{
@@ -5392,6 +5503,7 @@ public class LinkedList {
 // Q.107 --> REVERSE A LINKEDLIST (ITERATIVE).
 
 public class LinkedList{
+
     public static class Node{
     
         int data;
@@ -5902,7 +6014,7 @@ public class LinkedList{
     }
 }
 
---------------------------------------LINKED LIST ( PART 2 )----------------------------------------------
+# -------------LINKED LIST ( PART 2 )------------
 
 // Q. --> DETECT A LOOP/CYCLE IN A LINKED LIST.
 
@@ -6123,6 +6235,7 @@ public class LinkedList{
 }
 
 //Q.112 --> ZIG-ZAG LINKED LIST.
+
 FOR A LNKEDLIST OF THE FORM: L(1)->L(2)->L(3)->L(4)....L(n-1)->L(n). CONVERT IT INTO ZIG-ZAG FORM i.e L(1)->L(n)->L(2)->L(n-1)->L(3)-L(n-2)......
 
 <img width="647" height="307" alt="image" src="https://github.com/user-attachments/assets/cbcce606-c1ec-49ae-9a78-2fd0be4ef47b" />
@@ -6692,8 +6805,7 @@ public class LinkedList{
 
 //Q.113 --> 
 
-Question 1 :
-Intersection of Two Linked Lists
+Question 1 : Intersection of Two Linked Lists
 
 In a system there are two singly linked list. By some programming error, the end node of one
 of the linked lists got linked to the second list, forming an inverted Y-shaped list. Write a
@@ -6919,8 +7031,7 @@ public class LinkedList{
 
 //Q.114 --> 
 
-Question 2 :
-Delete N Nodes After M Nodes of a Linked List
+Question 2 : Delete N Nodes After M Nodes of a Linked List
 
 We have a linked list and two integers M and N. Traverse the linked list such that you retain M
 nodes then delete next N nodes, continue the same till end of the linked list. Difficulty Level:
@@ -7041,8 +7152,7 @@ public class LinkedList{
 
 //Q.115 -->
 
-Question 3 :
-Swapping Nodes in a Linked List
+Question 3 : Swapping Nodes in a Linked List
 
 We have a linked list and two keys in it, swap nodes for two given keys. Nodes should be
 swapped by changing links. Swapping data of nodes may be expensive in many situations when
@@ -7165,8 +7275,7 @@ public class LinkedList{
 
 //Q.116 -->
 
-Question 4 :
-Odd Even Linked List
+Question 4 : Odd Even Linked List
 
 We have a Linked List of integers, write a function to modify the linked list such that all even
 numbers appear before all the odd numbers in the modified linked list. Also, keep the order of
@@ -7301,8 +7410,7 @@ public class LinkedList{
 }
 //Q.117 -->
 
-Question 5 :
-Merge k Sorted Lists
+Question 5 : Merge k Sorted Lists
 
 We have K sorted linked lists of size N each, merge them and print the sorted output.
 
@@ -7450,7 +7558,7 @@ public class LinkedList{
     }
 }
 
----------------------------------- STACKS ( PART - 1 ) ------------------------------------
+# ---------------STACKS ( PART - 1 )---------------
 
 //Q. --> IMPLEMENTATION OF STACK USING ARRAY LIST.
 
@@ -7502,7 +7610,9 @@ public class StackB {
 }
 
 
-//Q. --> IMPLEMENTATION OF STACK USING LINKED LIST.                                { IMP <- AKSKED IN -- AMAZON, OYO }
+//Q. --> IMPLEMENTATION OF STACK USING LINKED LIST.                                
+
+# { IMP <- AKSKED IN -- AMAZON, OYO }
 
 public class StackB {
 
@@ -7583,7 +7693,9 @@ public class StackB{
     } 
 }
 
-//Q.118 --> PUSH AT THE BOTTOM OF STACK.                                                   { AKSKED IN -- AMAZON }
+//Q.118 --> PUSH AT THE BOTTOM OF STACK.                                                   
+
+# { AKSKED IN -- AMAZON }
 
 import java.util.*;
 public class StackB{
@@ -7613,7 +7725,9 @@ public class StackB{
     } 
 }
 
-//Q.119 --> REVERSE A STRING USING A STACK.                                                   { AKSKED IN -- PAYTM, FLIPKART, ORACLE, MICROSOFT }
+//Q.119 --> REVERSE A STRING USING A STACK.                                                   
+
+# { AKSKED IN -- PAYTM, FLIPKART, ORACLE, MICROSOFT }
 
 import java.util.*;
 public class StackB{
@@ -7684,7 +7798,9 @@ public class StackB{
     } 
 }
 
-//Q.121 --> STOCK SPAN PROBLEM.                                                   { ASKED IN - MICROSOFT, FLIPKART, ORACLE, AMAZON }
+//Q.121 --> STOCK SPAN PROBLEM.                                                   
+
+# { ASKED IN - MICROSOFT, FLIPKART, ORACLE, AMAZON }
 
 import java.util.*;
 public class StackB{
@@ -7729,8 +7845,10 @@ public class StackB{
     } 
 }
 
-//Q.122 --> NEXT GREATER ELEMENT.                                                                       
+//Q.122 --> NEXT GREATER ELEMENT.    
+
 The next greater element of some element x in an array is the 'first greater' element that is to the 'right of x' in the same array.
+
 arr = [6,8,0,1,3]
 next Greater = [8,-1,1,3,-1]
 
@@ -7847,7 +7965,9 @@ public class StackB{
     } 
 }
 
-//Q.124 --> DUPLICATE PARENTHESES.                                                       { ASKED IN -- MICROSPFT, GOOGLE }
+//Q.124 --> DUPLICATE PARENTHESES.  
+
+# { ASKED IN -- MICROSPFT, GOOGLE }
 
 Given a balanced expression, find if it contains duplicate parentheses or not. A set of
 parentheses are duplicate if the same subexpression is surrounded by multiple
@@ -7895,6 +8015,7 @@ public class StackB{
 }
 
 //Q.125 --> MAX AREA IN HISTOGRAM.
+
 Given an array of integers heights representing the histogram's bar height where the
 width of each bar is 1, return the area of the largest rectangle in the histogram.
 heights = [2,1,5,6,2,3]
@@ -8161,7 +8282,7 @@ public class StackB{
     }
 }
 
------------------------------------------------ HASHING --------------------------------------------------------
+# -----------------------HASHING--------------------------
 
 //Q. --> CREATION AND OPERATION ON HASHMAP.
 
@@ -8202,7 +8323,9 @@ public class ClassRoom{
     }
 }
 
-//Q.  --> IMPLEMENTATION OF HASHMAP (FROM SCRATCH).                --------->                           { CAN BE ASKED IN INTERVIEWS }
+//Q.  --> IMPLEMENTATION OF HASHMAP (FROM SCRATCH).                                
+
+# { CAN BE ASKED IN INTERVIEWS }
 
 import java.util.*;
 import java.util.LinkedList;
@@ -8961,7 +9084,7 @@ public class ClassRoom {
 
 //Q.140 -->
 
-BONUS (LRU Cache)   ------------------   { IMPORTANT }
+# BONUS (LRU Cache)   ------------------   { IMPORTANT }
 
 Please go on the platform and solve this question : https://leetcode.com/problems/lru-cache/
        
